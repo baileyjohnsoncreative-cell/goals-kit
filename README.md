@@ -39,7 +39,7 @@ On a phone, download **my-goals-plan.json** instead, open [the web page](https:/
 
 Menus change now and then. If yours look different, see [Claude's own guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
-### ChatGPT, Gemini and other AIs
+### ChatGPT, Grok, Gemini and other AIs
 
 1. Open **[the prompt](https://github.com/baileyjohnsoncreative-cell/goals-kit/raw/main/prompt-for-any-ai.txt)**, select all of it and copy it.
 2. Paste it into a new chat and answer the questions.
